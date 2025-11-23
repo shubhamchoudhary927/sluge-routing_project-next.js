@@ -16,6 +16,14 @@ export default function page() {
       className ='px-6 py-3 bg-green-600 text-white rounded-lg font-semibold '>
         carier
       </Link>
+      <Link
+      href="/templechoosing"
+      className="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold ">
+      goto templechoosing</Link>
+      <Link href="/test"
+      className="px-6 py-3 bg-yellow-600 text-white rounded-lg font-semibold shadow-md">
+      go to test page
+      </Link>
       </>
     </div>
   )
